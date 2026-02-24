@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AccionesBackend/AccionesBackend.csproj" Id="18e9d620-4736-4c93-a070-360d7af8c30d" />
+  <Project Path="Dominio/Dominio.csproj" Id="1f3b7391-c9f1-4164-9fb8-5acc90ec46ae" />
+  <Project Path="Presentacion/Presentacion.csproj" Id="c588a20d-33d4-4a53-ba5f-9fa198eb4948" />
+</Solution>

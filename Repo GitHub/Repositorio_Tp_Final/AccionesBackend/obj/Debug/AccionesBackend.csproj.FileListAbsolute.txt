@@ -1,0 +1,9 @@
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\AccionesBackend\bin\Debug\AccionesBackend.dll
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\AccionesBackend\bin\Debug\AccionesBackend.pdb
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\AccionesBackend\bin\Debug\Dominio.dll
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\AccionesBackend\bin\Debug\Dominio.pdb
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\AccionesBackend\obj\Debug\AccionesBackend.csproj.AssemblyReference.cache
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\AccionesBackend\obj\Debug\AccionesBackend.csproj.CoreCompileInputs.cache
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\AccionesBackend\obj\Debug\Acciones.44BEDAFE.Up2Date
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\AccionesBackend\obj\Debug\AccionesBackend.dll
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\AccionesBackend\obj\Debug\AccionesBackend.pdb

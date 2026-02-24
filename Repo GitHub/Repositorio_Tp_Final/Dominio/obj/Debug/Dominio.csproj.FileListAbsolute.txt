@@ -1,0 +1,6 @@
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Dominio\bin\Debug\Dominio.dll
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Dominio\bin\Debug\Dominio.pdb
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Dominio\obj\Debug\Dominio.csproj.AssemblyReference.cache
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Dominio\obj\Debug\Dominio.csproj.CoreCompileInputs.cache
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Dominio\obj\Debug\Dominio.dll
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Dominio\obj\Debug\Dominio.pdb

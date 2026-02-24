@@ -1,0 +1,16 @@
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\bin\Debug\Presentacion.exe.config
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\bin\Debug\Presentacion.exe
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\bin\Debug\Presentacion.pdb
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\obj\Debug\Presentacion.csproj.AssemblyReference.cache
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\obj\Debug\Presentacion.Properties.Resources.resources
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\obj\Debug\Presentacion.csproj.GenerateResource.cache
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\obj\Debug\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\obj\Debug\Presentacion.exe
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\obj\Debug\Presentacion.pdb
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\obj\Debug\Presentacion.frmArticulos.resources
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\bin\Debug\AccionesBackend.dll
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\bin\Debug\Dominio.dll
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\bin\Debug\AccionesBackend.pdb
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\bin\Debug\Dominio.pdb
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\obj\Debug\Presenta.BC77CD05.Up2Date
+C:\Users\Javi\Desktop\TPFinalNivel2_Berazain\Presentacion\obj\Debug\Presentacion.frmAltaArticulo.resources
